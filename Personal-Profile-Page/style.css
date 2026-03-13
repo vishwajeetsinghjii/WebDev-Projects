@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background-image: url('image.png');
+    background-size:cover;
+}
+
+#profile-pic {
+    border-radius: 50%;
+    border: 1px solid #060606;
+    background-color: whitesmoke;
+    height: 150px;
+    width: 150px;
+    margin: 15px;
+    padding:2px;
+    display : block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#animate {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    font-family: monospace;
+    font-size: 2em;
+    animation: typing 4s steps(40, end) forwards, blink 0.75s step-end infinite;
+    margin: 0 auto;
+    text-align: center;
+    display: inline-block;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 36ch;
+    }
+}
+
+@keyframes blink {
+    0%, 100% {
+        border-right: 2px solid transparent;
+    }
+    50% {
+        border-right: 2px solid transparent;
+    }
+}
+
+#first,#second,#third,#fourth,#fifth,#sixth{
+    display: flex;
+    justify-content: center;
+
+}
+
+#about{
+    background-color: whitesmoke;
+    display: inline-block;
+    margin: 10px;
+    width: 500px;
+    padding: 5px;
+}
+
+#skills{
+    background-color: #48cae4;
+    display: inline-block;
+    margin: 10px;
+    width: 500px;
+    padding: 5px;
+}
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+#hobbies{
+    background-color: #48cae4;
+    display: inline-block;
+    margin: 10px;
+    width: 500px;
+    padding: 5px;
+}
+
+#education{
+    background-color: whitesmoke;
+    display: inline-block;
+    margin: 10px;
+    width: 500px;
+    padding: 5px;
+}
+
+#projects{
+    background-color: whitesmoke;
+    display: inline-block;
+    margin: 10px;
+    width: 500px;
+    padding: 5px;
+}
+#achievements{
+    background-color: #48cae4;
+    display: inline-block;
+    margin: 10px;
+    width: 500px;
+    padding: 5px;
+}
+#contact{
+    background-color: #48cae4;
+    display: inline-block;
+    margin: 10px;
+    width: 500px;
+    padding: 5px;
+}
+#social{
+    background-color: whitesmoke;
+    display: inline-block;
+    margin: 10px;
+    width: 500px;
+    padding: 5px;
+}
+
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    position: static;
+}
